@@ -1,0 +1,7 @@
+{
+  "name": "Rafal Pro - Restaurant Management & POS",
+  "description": "A high-performance, RTL-ready professional POS and restaurant management system with inventory, HR, accounting, and touch-optimized sales interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
